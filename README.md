@@ -2,7 +2,6 @@
 
 A simple and interactive Employee Management System built using React.js. This project allows users to manage employee records through a clean interface with search, add, edit, and delete functionalities.
 
-![Employee Management System Preview](employee-management-preview.png)
 
 ## Features
 
