@@ -14,6 +14,7 @@ function App() {
       return employee.id!==id; 
     })
     setemployees(updateEmployees);
+    setfilteremployees(null);
   };
   const UpdateEmployee=()=>{
     const updateEmployee=employees.map((employee)=>{
@@ -23,6 +24,7 @@ function App() {
         return employee;
       });
       setemployees(updateEmployee);
+      setfilteremployees(null);
       seteditId(null);
       seteditdept("");
     };
@@ -35,6 +37,7 @@ function App() {
      dept:dept
     }
     setemployees([...employees,newEmployee]);
+    setfilteremployees(null);
     setname("");
     setage("");
     setcolor("");
@@ -44,7 +47,6 @@ function App() {
   const[search,setsearch]=useState("");
   const[editId,seteditId]=useState(null);
   const[editdept,seteditdept]=useState("");
-  const[count,setcount]=useState(0);
   const[showForm,setshowForm]=useState(false);
   const[name,setname]=useState("");
   const[age,setage]=useState("");
